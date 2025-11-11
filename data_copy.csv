@@ -1,0 +1,99 @@
+"Age","Gender","What.best.describes.your.personality.","Which.describes.your.thinking.style.better.","How.do.you.usually.make.decisions.","Do.you.prefer.working.in.groups.or.alone.","What.is.your.main.hobby.","How.many.hours.per.week.do.you.spend.on.your.hobby.","Do.you.prefer.indoor.or.outdoor.hobbies.","Are.you.open.to.learning.a.new.hobby.","Are.you.satisfied.with.your.productivity.level.on.daily.basis.","Do.you.sleep.stress.free.and.happy.with.your.day.","Current.CGPA.","gender_num","personality_num","thinking_num","decision_num","work_pref_num","age_numeric"
+"20 - 25","Female","Extrovert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Dance","0-2","Indoor","Yes","No","No","7 - 8",1,2,2,1,2,22.5
+"18 - 20","Female","Introvert","Creative","Impulsive (quick, without much thought)","Group","Singing","0-2","Indoor","Yes","Yes","Yes","< 6",1,3,3,2,3,19
+"20 - 25","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Singing",">10","Mixed","Yes","No","No","7 - 8",2,1,2,1,1,22.5
+"18 - 20","Female","Ambivert","Both","Planned (organized, well thought out)","Depends on situation","Painting","0-2","Mixed","Yes","Yes","Yes","8 - 9",1,1,2,3,2,19
+"20 - 25","Female","Introvert","Creative","Balanced (sometimes quick, sometimes planned)","Depends on situation","Painting","0-2","Indoor","Yes","No","No","7 - 8",1,3,3,1,2,22.5
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Photography","0-2","Indoor","Yes","Yes","Yes","8 - 9",1,1,2,1,2,19
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Cooking","3-5","Mixed","Yes","No","Yes","8 - 9",1,1,2,1,2,19
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Singing","3-5","Mixed","Maybe","No","Yes","7 - 8",1,1,2,1,1,19
+"18 - 20","Female","Ambivert","Both","Planned (organized, well thought out)","Depends on situation","Dance","3-5","Mixed","Yes","No","No","8 - 9",1,1,2,3,2,19
+"18 - 20","Male","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Photography","0-2","Indoor","Maybe","No","Yes","6 - 7",2,3,2,1,2,19
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Painting","0-2","Indoor","Yes","No","No","8 - 9",1,1,2,1,1,19
+"20 - 25","Female","Introvert","Both","Planned (organized, well thought out)","Alone","Painting","0-2","Indoor","Yes","No","No","8 - 9",1,3,2,3,1,22.5
+"20 - 25","Male","Ambivert","Creative","Balanced (sometimes quick, sometimes planned)","Alone","Other",">10","Indoor","No","No","Yes","8 - 9",2,1,3,1,1,22.5
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Photography","0-2","Outdoor","Yes","Yes","Yes","8 - 9",1,1,2,1,2,19
+"20 - 25","Female","Introvert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Reading",">10","Indoor","Maybe","No","No","7 - 8",1,3,1,1,2,22.5
+"18 - 20","Male","Introvert","Both","Impulsive (quick, without much thought)","Depends on situation","Crochet",">10","Outdoor","No","Yes","No","< 6",2,3,2,2,2,19
+"18 - 20","Male","Introvert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Sports","3-5","Mixed","Yes","No","No","7 - 8",2,3,1,1,2,19
+"18 - 20","Female","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other","3-5","Mixed","Yes","No","No","6 - 7",1,3,2,1,2,19
+"18 - 20","Male","Extrovert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Sports",">10","Outdoor","Yes","Yes","Yes","7 - 8",2,2,2,1,1,19
+"20 - 25","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Gaming","3-5","Mixed","Yes","No","Yes","7 - 8",2,1,2,1,2,22.5
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Group","Sports",">10","Mixed","Yes","No","Yes","8 - 9",2,1,2,1,3,19
+"20 - 25","Male","Introvert","Analytical","Balanced (sometimes quick, sometimes planned)","Alone","Dance",">10","Outdoor","Yes","No","Yes","9 - 10",2,3,1,1,1,22.5
+"20 - 25","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other",">10","Indoor","Yes","No","Yes","8 - 9",1,1,2,1,2,22.5
+"20 - 25","Male","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other","0-2","Indoor","Yes","No","Yes","7 - 8",2,1,1,1,2,22.5
+"18 - 20","Female","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Painting","0-2","Mixed","Yes","No","No","8 - 9",1,1,1,1,2,19
+"18 - 20","Male","Extrovert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Reading","0-2","Indoor","Yes","Yes","Yes","8 - 9",2,2,2,1,2,19
+"20 - 25","Male","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Other","3-5","Mixed","Yes","No","No","8 - 9",2,3,2,1,1,22.5
+"18 - 20","Male","Introvert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Reading","0-2","Mixed","Yes","No","No","8 - 9",2,3,1,1,2,19
+"18 - 20","Female","Extrovert","Creative","Planned (organized, well thought out)","Depends on situation","Cooking","3-5","Mixed","Yes","Yes","Yes","8 - 9",1,2,3,3,2,19
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Dance","0-2","Indoor","Yes","Yes","No","8 - 9",1,1,2,1,2,19
+"20 - 25","Male","Extrovert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Reading","3-5","Indoor","Yes","No","Yes","7 - 8",2,2,1,1,2,22.5
+"20 - 25","Male","Ambivert","Creative","Balanced (sometimes quick, sometimes planned)","Group","Other","0-2","Mixed","Yes","Yes","Yes","7 - 8",2,1,3,1,3,22.5
+"18 - 20","Female","Introvert","Both","Planned (organized, well thought out)","Depends on situation","Singing","0-2","Indoor","Yes","No","No","8 - 9",1,3,2,3,2,19
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Painting","0-2","Indoor","Maybe","No","No","7 - 8",1,1,2,1,2,19
+"18 - 20","Male","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Group","Gaming","0-2","Indoor","Maybe","No","No","6 - 7",2,3,2,1,3,19
+"18 - 20","Female","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Reading","6-10","Indoor","Yes","No","No","9 - 10",1,3,2,1,1,19
+"18 - 20","Male","Ambivert","Analytical","Planned (organized, well thought out)","Depends on situation","Cooking","0-2","Mixed","Yes","No","Yes","7 - 8",2,1,1,3,2,19
+"20 - 25","Female","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Singing","0-2","Indoor","Maybe","No","No","8 - 9",1,3,2,1,2,22.5
+"18 - 20","Female","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Singing","0-2","Mixed","Yes","No","No","6 - 7",1,1,1,1,2,19
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Group","Painting","0-2","Mixed","Yes","No","No","6 - 7",1,1,2,1,3,19
+"20 - 25","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other","0-2","Mixed","Yes","No","No","7 - 8",1,1,2,1,2,22.5
+"20 - 25","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Painting","0-2","Mixed","No","No","No","6 - 7",1,1,2,1,1,22.5
+"20 - 25","Female","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Dance","0-2","Indoor","Yes","No","Yes","8 - 9",1,3,2,1,1,22.5
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Reading","0-2","Indoor","Maybe","No","No","7 - 8",2,1,2,1,2,19
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Sports","3-5","Outdoor","Yes","Yes","No","8 - 9",2,1,2,1,2,19
+"18 - 20","Male","Ambivert","Both","Impulsive (quick, without much thought)","Group","Other","0-2","Indoor","No","No","No","8 - 9",2,1,2,2,3,19
+"18 - 20","Male","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Sports","0-2","Mixed","Yes","No","Yes","8 - 9",2,1,1,1,2,19
+"18 - 20","Male","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Sports","3-5","Outdoor","Yes","No","No","7 - 8",2,1,1,1,2,19
+"20 - 25","Male","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Singing","0-2","Mixed","Yes","Yes","Yes","7 - 8",2,1,1,1,2,22.5
+"18 - 20","Male","Introvert","Both","Planned (organized, well thought out)","Depends on situation","Gaming","6-10","Mixed","Maybe","Yes","Yes","9 - 10",2,3,2,3,2,19
+"20 - 25","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Sports","0-2","Outdoor","Yes","Yes","Yes","7 - 8",2,1,2,1,2,22.5
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Other","0-2","Indoor","Yes","Yes","Yes","7 - 8",2,1,2,1,1,19
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other","3-5","Indoor","Yes","No","No","9 - 10",2,1,2,1,2,19
+"18 - 20","Male","Ambivert","Analytical","Planned (organized, well thought out)","Depends on situation","Other","6-10","Mixed","Yes","Yes","Yes","8 - 9",2,1,1,3,2,19
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other","3-5","Mixed","Yes","No","Yes","9 - 10",2,1,2,1,2,19
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Dance","0-2","Mixed","Yes","No","No","8 - 9",1,1,2,1,1,19
+"18 - 20","Female","Introvert","Analytical","Balanced (sometimes quick, sometimes planned)","Alone","Cooking","0-2","Indoor","Yes","No","No","9 - 10",1,3,1,1,1,19
+"18 - 20","Female","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Group","Reading","6-10","Mixed","Yes","No","Yes","8 - 9",1,1,1,1,3,19
+"18 - 20","Male","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Gaming","6-10","Outdoor","Yes","No","Yes","7 - 8",2,3,2,1,1,19
+"18 - 20","Female","Ambivert","Analytical","Impulsive (quick, without much thought)","Depends on situation","Crochet","0-2","Indoor","Yes","No","No","7 - 8",1,1,1,2,2,19
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Sports",">10","Outdoor","Yes","No","No","8 - 9",2,1,2,1,2,19
+"18 - 20","Male","Introvert","Analytical","Balanced (sometimes quick, sometimes planned)","Alone","Other","3-5","Indoor","Yes","No","Yes","9 - 10",2,3,1,1,1,19
+"18 - 20","Female","Ambivert","Creative","Balanced (sometimes quick, sometimes planned)","Depends on situation","Painting","0-2","Mixed","Maybe","No","No","7 - 8",1,1,3,1,2,19
+"18 - 20","Male","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other","3-5","Mixed","Maybe","No","Yes","7 - 8",2,1,1,1,2,19
+"20 - 25","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Painting","0-2","Indoor","Yes","Yes","No","8 - 9",1,1,2,1,1,22.5
+"18 - 20","Female","Introvert","Analytical","Planned (organized, well thought out)","Alone","Dance","0-2","Indoor","Yes","No","No","8 - 9",1,3,1,3,1,19
+"18 - 20","Female","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Painting","0-2","Mixed","Yes","No","Yes","8 - 9",1,3,2,1,2,19
+"18 - 20","Male","Extrovert","Analytical","Planned (organized, well thought out)","Group","Gaming","0-2","Outdoor","Yes","Yes","Yes","< 6",2,2,1,3,3,19
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Dance","0-2","Indoor","Yes","No","Yes","8 - 9",2,1,2,1,2,19
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Group","Gaming","0-2","Outdoor","Yes","Yes","Yes","7 - 8",2,1,2,1,3,19
+"18 - 20","Female","Introvert","Analytical","Planned (organized, well thought out)","Alone","Reading","3-5","Indoor","No","No","No","8 - 9",1,3,1,3,1,19
+"20 - 25","Female","Introvert","Creative","Impulsive (quick, without much thought)","Alone","Singing","6-10","Indoor","No","No","No","6 - 7",1,3,3,2,1,22.5
+"18 - 20","Male","Introvert","Both","Planned (organized, well thought out)","Alone","Other","3-5","Indoor","No","No","No","8 - 9",2,3,2,3,1,19
+"18 - 20","Female","Introvert","Analytical","Impulsive (quick, without much thought)","Alone","Other","0-2","Indoor","Maybe","No","Yes","8 - 9",1,3,1,2,1,19
+"20 - 25","Male","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Alone","Cooking","6-10","Outdoor","Yes","Yes","Yes","6 - 7",2,3,2,1,1,22.5
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Group","Other","0-2","Outdoor","Yes","No","Yes","9 - 10",1,1,2,1,3,19
+"20 - 25","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other","0-2","Indoor","Maybe","Yes","Yes","7 - 8",2,1,2,1,2,22.5
+"20 - 25","Male","Introvert","Analytical","Balanced (sometimes quick, sometimes planned)","Alone","Gaming","0-2","Indoor","Yes","No","No","6 - 7",2,3,1,1,1,22.5
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Dance","0-2","Mixed","Yes","No","Yes","9 - 10",2,1,2,1,2,19
+"18 - 20","Male","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Gaming","3-5","Indoor","Yes","No","No","8 - 9",2,1,1,1,2,19
+"18 - 20","Female","Ambivert","Both","Impulsive (quick, without much thought)","Depends on situation","Other","0-2","Outdoor","Yes","No","Yes","8 - 9",1,1,2,2,2,19
+"20 - 25","Male","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Depends on situation","Gaming","3-5","Mixed","Maybe","No","No","8 - 9",2,1,1,1,2,22.5
+"18 - 20","Male","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Sports",">10","Indoor","Yes","No","No","8 - 9",2,1,2,1,2,19
+"20 - 25","Male","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Reading",">10","Indoor","Yes","No","Yes","7 - 8",2,3,2,1,2,22.5
+"18 - 20","Male","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Reading","0-2","Indoor","Yes","No","Yes","6 - 7",2,3,2,1,2,19
+"18 - 20","Male","Ambivert","Creative","Impulsive (quick, without much thought)","Depends on situation","Painting","3-5","Mixed","Yes","No","No","6 - 7",2,1,3,2,2,19
+"20 - 25","Male","Introvert","Creative","Impulsive (quick, without much thought)","Depends on situation","Other",">10","Mixed","Yes","No","Yes","6 - 7",2,3,3,2,2,22.5
+"20 - 25","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Cooking","0-2","Indoor","Yes","No","No","7 - 8",1,1,2,1,2,22.5
+"18 - 20","Female","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other","0-2","Outdoor","Yes","No","No","9 - 10",1,3,2,1,2,19
+"18 - 20","Male","Introvert","Analytical","Planned (organized, well thought out)","Alone","Reading","0-2","Indoor","No","No","No","8 - 9",2,3,1,3,1,19
+"18 - 20","Male","Introvert","Creative","Balanced (sometimes quick, sometimes planned)","Depends on situation","Gaming","0-2","Indoor","Yes","No","Yes","6 - 7",2,3,3,1,2,19
+"18 - 20","Male","Ambivert","Creative","Balanced (sometimes quick, sometimes planned)","Alone","Singing","3-5","Indoor","Yes","No","No","6 - 7",2,1,3,1,1,19
+"18 - 20","Male","Ambivert","Analytical","Impulsive (quick, without much thought)","Alone","Cooking","0-2","Indoor","Yes","No","No","7 - 8",2,1,1,2,1,19
+"18 - 20","Male","Ambivert","Creative","Planned (organized, well thought out)","Alone","Gaming","6-10","Outdoor","No","No","Yes","8 - 9",2,1,3,3,1,19
+"18 - 20","Female","Ambivert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Reading","0-2","Indoor","Yes","No","Yes","9 - 10",1,1,2,1,2,19
+"18 - 20","Male","Ambivert","Analytical","Balanced (sometimes quick, sometimes planned)","Alone","Other","3-5","Mixed","Maybe","No","No","8 - 9",2,1,1,1,1,19
+"20 - 25","Male","Extrovert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Gaming",">10","Mixed","Maybe","Yes","Yes","7 - 8",2,2,2,1,2,22.5
+"18 - 20","Male","Introvert","Both","Balanced (sometimes quick, sometimes planned)","Depends on situation","Other","0-2","Mixed","Yes","Yes","No","7 - 8",2,3,2,1,2,19
